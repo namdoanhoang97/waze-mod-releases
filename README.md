@@ -2,7 +2,7 @@
 
 Nơi đăng các bản phát hành của Waze Mod, dưới dạng file bản vá `.mpp` (tương thích với Morphe).
 
-[**Download v95**](../../releases/latest)
+[**Tải bản mới nhất**](../../releases/latest)
 
 ## Phiên bản Waze
 
