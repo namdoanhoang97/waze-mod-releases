@@ -1,6 +1,6 @@
-# waze-mod-releases
+# Nam Mod
 
-Nơi đăng các bản phát hành của Waze Mod, dưới dạng file bản vá `.mpp` (tương thích với Morphe).
+Nơi đăng các bản phát hành của Nam Mod (mod cho Waze), dưới dạng file bản vá `.mpp` (tương thích với Morphe).
 
 [**Tải bản mới nhất**](../../releases/latest)
 
@@ -16,7 +16,7 @@ Thông tin bản mới nhất ở dạng máy đọc được. `versionCode` b�
 
 ## Ghi công và giấy phép
 
-- Dựa trên [ShindouAris/morphe-patches](https://github.com/ShindouAris/morphe-patches), có sửa đổi và bổ sung.
+- Phát triển từ Waze Mod của Chisadin, có sửa đổi và bổ sung. Nguồn gốc đầy đủ ghi trong file `NOTICE` của mã nguồn.
 - Giấy phép: [GNU GPL v3.0](https://www.gnu.org/licenses/gpl-3.0.html). Mã nguồn tương ứng được đính kèm trong từng bản phát hành.
 
 Dự án không chính thức, không liên kết với Waze, Google hay Morphe.

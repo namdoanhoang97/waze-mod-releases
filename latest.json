@@ -1,10 +1,10 @@
 {
-  "versionCode": 96,
-  "versionName": "v96",
+  "versionCode": 97,
+  "versionName": "v97",
   "wazeVersion": "5.30.0.0",
-  "mppUrl": "https://github.com/namdoanhoang97/waze-mod-releases/releases/download/v96/patches-1.16.0-v96.mpp",
-  "sourceUrl": "https://github.com/namdoanhoang97/waze-mod-releases/releases/download/v96/waze-mod-v96-source.zip",
-  "sha256": "f173ab7e6ecccc6e19783eeb28a4e754a6836e4d4dad574744a99d5a79b6fe9c",
-  "releaseNotes": "Waze Mod v96 cho Waze 5.30.0.0.",
+  "mppUrl": "https://github.com/namdoanhoang97/waze-mod-releases/releases/download/v97/nam-mod-v97.mpp",
+  "sourceUrl": "https://github.com/namdoanhoang97/waze-mod-releases/releases/download/v97/nam-mod-v97-source.zip",
+  "sha256": "a05246026f1f0860edcf41d67da2029b8ba4c4e12020c821d0837475739c3ea4",
+  "releaseNotes": "Nam Mod v97 cho Waze 5.30.0.0.",
   "mandatory": false
 }
