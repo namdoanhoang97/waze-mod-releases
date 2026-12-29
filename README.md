@@ -6,7 +6,7 @@ Nơi đăng các bản phát hành của Nam Mod (mod cho Waze), dưới dạng 
 
 ## Phiên bản Waze
 
-Bản vá dành cho Waze **5.30.0.0**. Các phiên bản khác nhiều khả năng không chạy được.
+Bản vá dành cho Waze **5.30.5.0**. Các phiên bản khác nhiều khả năng không chạy được.
 
 Repo này không chứa APK của Waze. Bạn cần tự có file Waze gốc rồi vá bằng file `.mpp`.
 
