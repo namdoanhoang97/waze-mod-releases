@@ -1,10 +1,10 @@
 {
-  "versionCode": 97,
-  "versionName": "v97",
-  "wazeVersion": "5.30.0.0",
-  "mppUrl": "https://github.com/namdoanhoang97/waze-mod-releases/releases/download/v97/nam-mod-v97.mpp",
-  "sourceUrl": "https://github.com/namdoanhoang97/waze-mod-releases/releases/download/v97/nam-mod-v97-source.zip",
-  "sha256": "a05246026f1f0860edcf41d67da2029b8ba4c4e12020c821d0837475739c3ea4",
-  "releaseNotes": "Nam Mod v97 cho Waze 5.30.0.0.",
+  "versionCode": 98,
+  "versionName": "v98",
+  "wazeVersion": "5.30.5.0",
+  "mppUrl": "https://github.com/namdoanhoang97/waze-mod-releases/releases/download/v98/nam-mod-v98.mpp",
+  "sourceUrl": "https://github.com/namdoanhoang97/waze-mod-releases/releases/download/v98/nam-mod-v98-source.zip",
+  "sha256": "4ff453cbb405d8704e30a39f0bc2bb22afd220a9b022b1bcf3f1b72c8f74104f",
+  "releaseNotes": "Nam Mod v98 cho Waze 5.30.5.0. Bấm XUẤT TẤT CẢ trước khi cập nhật.",
   "mandatory": false
 }
